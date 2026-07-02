@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Virtual environments
+.venv/
+env/
+*/env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Model files (large)
+*.h5
+*.pb
+*.tflite
+*.onnx
+*.pth
+*.ckpt
+checkpoints/
+
+# Simulation artifacts
+simulation/logs/
+simulation/videos/
+
+# ROS
+build/
+devel/
+install/
+logs/
+
+# Arduino/ESP32
+firmware/build/
+firmware/.pio/
+
+# Secrets
+.env
+secrets.yaml
+config.local.yaml
+
+# Temporary
+tmp/
+temp/
+*.tmp
